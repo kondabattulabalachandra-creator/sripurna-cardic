@@ -6,6 +6,7 @@ A responsive static clinic website for Sri Purna Cardiac Care and Dr. Srikanth N
 
 - `index.html` — clinic homepage with doctor, services, clinic details, and appointment request.
 - `dr-srikanth-nakka/index.html` — Dr. Nakka’s professional profile, qualifications, experience, and family photo.
+- `sample-interventions/index.html` — selected before-and-after case images for Fenestrated TEVAR and coronary interventions.
 
 ## Technology
 
@@ -23,11 +24,11 @@ From the repository root, run:
 python3 -m http.server 8000
 ```
 
-Then visit <http://localhost:8000> and <http://localhost:8000/dr-srikanth-nakka/>.
+Then visit <http://localhost:8000>, <http://localhost:8000/dr-srikanth-nakka/>, and <http://localhost:8000/sample-interventions/>.
 
 ## Publishing
 
-The `.github/workflows/static.yml` workflow copies the clinic homepage, doctor profile, and required assets into the GitHub Pages artifact on pushes to `main`. The sitemap lists the homepage and doctor profile.
+The `.github/workflows/static.yml` workflow copies the clinic homepage, doctor profile, Sample Interventions page, and required assets into the GitHub Pages artifact on pushes to `main`. The sitemap lists all three public pages.
 
 ## Medical and operational notes
 

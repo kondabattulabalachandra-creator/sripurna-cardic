@@ -37,14 +37,18 @@ jobs:
         run: |
           mkdir -p _site/images
           cp index.html styles.css script.js robots.txt _site/
+          cp sample-interventions.js _site/
           cp sitemap.xml _site/sitemap.xml
           cp favicon.ico favicon.png favicon-32x32.png favicon-16x16.png apple-touch-icon.png _site/
           cp -R fonts _site/fonts
           mkdir -p _site/dr-srikanth-nakka
           cp dr-srikanth-nakka/index.html _site/dr-srikanth-nakka/index.html
+          mkdir -p _site/sample-interventions
+          cp sample-interventions/index.html _site/sample-interventions/index.html
           cp images/hero.webp images/dr-srikanth-nakka-clinic-portrait.webp images/dr-srikanth-nakka-at-sri-purna-cardiac-care.webp images/dr-srikanth-nakka-family.webp images/sri-purna-cardiac-care-logo-user.webp _site/images/
           cp images/cardiac-care-team.webp images/community-health-event.webp images/dr-srikanth-nakka-cardiology-conference-panel.webp images/dr-srikanth-nakka-cardiology-conference.webp images/dr-srikanth-nakka-consultation.webp _site/images/
           cp images/cardiac-care-table-meeting.webp images/dr-srikanth-nakka-batch-colleagues.webp images/dr-srikanth-nakka-cardiology-team.webp images/dr-srikanth-nakka-dm-cardiology-batchmates.webp images/dr-srikanth-nakka-heart-day-recognition.webp images/dr-srikanth-nakka-yashoda-health-session.webp _site/images/
+          cp "images/Af. stenting.webp" images/Af.sten.open.lad.webp images/Bf.stn.Lad..occln.webp images/Bf.stn.rca.webp "images/af.fensted tevar.webp" "images/bef.fensted tevar.webp" _site/images/
           cp -R images/responsive _site/images/responsive
           mkdir -p _site/images/services _site/vendor
           cp -R images/services/. _site/images/services/
