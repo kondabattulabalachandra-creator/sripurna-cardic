@@ -464,6 +464,45 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 
 .about-grid h2 { max-width: 18ch; }
 .about-copy { max-width: 66ch; }
+.about-interventions-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg-white);
+  color: var(--color-navy);
+  transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+}
+.about-interventions-link:hover {
+  border-color: var(--color-brand);
+  color: var(--color-brand-dark);
+}
+.about-interventions-link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.about-interventions-link-copy {
+  display: grid;
+  gap: 0.05rem;
+}
+.about-interventions-link-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.3;
+}
+.about-interventions-link-byline {
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+.about-interventions-link-arrow {
+  color: var(--color-brand);
+  font-size: var(--text-xl);
+  line-height: 1;
+}
 
 /* Services section — Bootstrap 5 grid, clinic palette, and consistent photo cards. */
 .services-section {
@@ -3003,18 +3042,9 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 
 .case-study-heading {
   display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr);
-  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   margin-bottom: var(--space-5);
-}
-
-.case-number {
-  padding-top: 0.1rem;
-  color: var(--color-brand-dark);
-  font-family: var(--fs-body);
-  font-size: var(--text-sm);
-  font-weight: 700;
 }
 
 .case-category {
@@ -3054,8 +3084,10 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
   margin: 0 0 var(--space-2);
   color: var(--color-navy);
   font-family: var(--fs-body);
-  font-size: var(--text-sm);
+  font-size: var(--text-xs);
   font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .angiogram-zoom {
@@ -3104,6 +3136,18 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 
 .zoom-hint span {
   color: var(--color-brand-dark);
+}
+
+.image-caption {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.image-caption strong {
+  color: var(--color-navy);
+  font-weight: 700;
 }
 
 .case-explanation {
