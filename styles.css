@@ -2869,57 +2869,56 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 
 /* Gentle finish for the professional-journey photo gallery. */
 .career-section .carousel-hint {
-  width: fit-content;
-  max-width: 100%;
-  margin: -1rem auto 1.1rem;
-  padding: 0.5rem 0.85rem;
-  border: 1px solid rgb(23 54 75 / 0.1);
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.78);
-  text-align: center;
+  width: auto;
+  margin: -1rem 0 1.1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
 }
 
 .career-carousel.is-ready {
   border-color: rgb(23 54 75 / 0.14);
-  border-radius: 1.25rem;
-  box-shadow: 0 22px 58px rgb(23 54 75 / 0.12), 0 2px 8px rgb(23 54 75 / 0.05);
+  border-radius: 0.9rem;
+  box-shadow: 0 12px 32px rgb(23 54 75 / 0.09), 0 2px 8px rgb(23 54 75 / 0.04);
 }
 
 .career-carousel.is-ready .career-gallery .career-photo > a,
 .career-carousel.is-ready .career-gallery .career-photo img {
-  background: radial-gradient(ellipse at center, #fff 0%, #edf3f5 100%);
+  background: #f1f4f5;
 }
 
 .career-carousel.is-ready .career-gallery .career-photo figcaption {
   padding: 1.15rem 1.35rem 1.25rem;
-  background: linear-gradient(180deg, #fff 0%, #fbfcfd 100%);
+  background: #fff;
 }
 
 .career-carousel.is-ready .career-gallery .career-photo figcaption span {
-  width: fit-content;
-  max-width: 100%;
-  padding: 0.3rem 0.62rem;
-  border: 1px solid rgb(23 54 75 / 0.1);
-  border-radius: 999px;
-  background: #eef4f6;
-  letter-spacing: 0.055em;
+  display: block;
+  width: auto;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  letter-spacing: 0.08em;
 }
 
 .career-carousel.is-ready .career-gallery .career-photo .gallery-open {
   position: absolute;
   inset: 0.9rem 0.9rem auto auto;
   display: grid;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.3rem;
+  height: 2.3rem;
   place-items: center;
   border: 1px solid rgb(255 255 255 / 0.72);
-  border-radius: 50%;
+  border-radius: 0.4rem;
   color: #fff;
-  background: rgb(16 46 64 / 0.78);
-  box-shadow: 0 3px 12px rgb(16 46 64 / 0.2);
+  background: rgb(16 46 64 / 0.84);
+  box-shadow: 0 2px 8px rgb(16 46 64 / 0.18);
   opacity: 0.95;
   transform: none;
-  backdrop-filter: blur(7px);
 }
 
 .career-carousel.is-ready .career-gallery .career-photo > a:hover .gallery-open,
@@ -2930,11 +2929,6 @@ h4 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 }
 
 @media (max-width: 767px) {
-  .career-section .carousel-hint {
-    border-radius: 0.85rem;
-    text-align: left;
-  }
-
   .career-carousel.is-ready .career-gallery .career-photo figcaption {
     padding: 1rem 1.1rem 1.1rem;
   }
